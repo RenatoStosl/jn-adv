@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /home/renato/jn-advoc/css /home/renato/jn-advoc/js /home/renato/jn-advoc/assets && echo \"Directories created\")",
+      "Bash(python3 -m http.server 8787)",
+      "Bash(echo \"Server PID $! started on :8787\")"
+    ],
+    "additionalDirectories": [
+      "/home/renato/jn-advoc"
+    ]
+  }
+}
